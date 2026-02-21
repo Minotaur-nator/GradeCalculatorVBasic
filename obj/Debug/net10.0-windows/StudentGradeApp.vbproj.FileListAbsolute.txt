@@ -1,0 +1,16 @@
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\bin\Debug\net10.0-windows\StudentGradeApp.exe
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\bin\Debug\net10.0-windows\StudentGradeApp.deps.json
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\bin\Debug\net10.0-windows\StudentGradeApp.runtimeconfig.json
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\bin\Debug\net10.0-windows\StudentGradeApp.dll
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\bin\Debug\net10.0-windows\StudentGradeApp.pdb
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\StudentGradeApp.Form1.resources
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\StudentGradeApp.vbproj.GenerateResource.cache
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\StudentGradeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\StudentGradeApp.AssemblyInfoInputs.cache
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\StudentGradeApp.AssemblyInfo.vb
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\StudentGradeApp.vbproj.CoreCompileInputs.cache
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\StudentGradeApp.dll
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\refint\StudentGradeApp.dll
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\StudentGradeApp.pdb
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\StudentGradeApp.genruntimeconfig.cache
+C:\Users\KAYASA\Desktop\KAAF Assignment\visual basic\project\schoolwork\StudentGradeApp\obj\Debug\net10.0-windows\ref\StudentGradeApp.dll
